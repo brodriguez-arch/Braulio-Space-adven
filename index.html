@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Braulio Artemis 2 Space Adventure</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="title-panel">
+        <p class="eyebrow">Mission launch</p>
+        <h1>Braulio Artemis 2 Space Adventure</h1>
+        <p class="subtitle">
+          Pilot your ship through deep space, explore strange locations, collect
+          tools, and survive long enough to complete your mission.
+        </p>
+      </section>
+
+      <section class="notes-card">
+        <h2>How to Play</h2>
+        <ul>
+          <li>Read each scene and choose what to do next.</li>
+          <li>Your hull can go up or down based on your choices.</li>
+          <li>Collect important items to unlock better outcomes.</li>
+          <li>Reach a winning ending before your hull reaches zero.</li>
+        </ul>
+      </section>
+
+      <section class="hud" aria-label="Player stats">
+        <div class="stat-card">
+          <span class="label">Hull</span>
+          <strong id="healthValue">3</strong>
+        </div>
+        <div class="stat-card">
+          <span class="label">Location</span>
+          <strong id="locationValue">Command Deck</strong>
+        </div>
+        <div class="stat-card inventory-card">
+          <span class="label">Inventory</span>
+          <strong id="inventoryValue">Scanner</strong>
+        </div>
+      </section>
+
+      <section class="story-card">
+        <h2 id="sceneTitle">Command Deck</h2>
+        <p id="storyText">
+          Your ship drifts near an uncharted sector. Three signals appear on the
+          console: a distress beacon, an asteroid field, and a glowing abandoned
+          station.
+        </p>
+
+        <div id="messageBox" class="message-box" aria-live="polite"></div>
+
+        <div class="choice-grid">
+          <button type="button" class="choice-btn" id="choice1"></button>
+          <button type="button" class="choice-btn" id="choice2"></button>
+          <button type="button" class="choice-btn" id="choice3"></button>
+        </div>
+
+        <button type="button" id="restartBtn" class="restart-btn hidden">
+          Restart Mission
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
